@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Aiden Jolly</title>
   <meta name="description" content="Aiden Jolly, founder of JOLLYWORLD and VYRE Records & Clothing. Los Angeles.">
-  <meta name="theme-color" content="#0d0d0c">
+  <meta name="theme-color" content="#0a0908">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -14,8 +14,9 @@
 <body>
 
   <header class="bar">
-    <a class="bar__name" href="#top">Aiden Jolly</a>
+    <a class="bar__name" href="#top">AJ</a>
     <nav class="bar__nav" aria-label="Sections">
+      <a href="#brands">Brands</a>
       <a href="#jollyworld">Jollyworld</a>
       <a href="#vyre">Vyre</a>
       <a href="#contact">Contact</a>
@@ -24,56 +25,89 @@
 
   <main id="top">
 
-    <!-- 1. ME -->
-    <section class="me" aria-labelledby="me-title">
-      <div class="wrap">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__type" aria-hidden="true">
+        <span class="hero__big hero__big--ghost" data-drift="-1" data-home="load">AIDEN</span>
+        <span class="hero__big" data-drift="1" data-home="load">JOLLY</span>
+      </div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <img class="hero__me" src="assets/aiden-cutout.webp" width="619" height="1030" alt="Aiden Jolly in a JOLLYWORLD Staff hoodie">
+
+      <div class="hero__card" aria-hidden="true">
+        <span class="hero__card-top">JW</span>
+        <span class="hero__card-label">Staff</span>
+      </div>
+      <p class="hero__sig" aria-hidden="true">Aiden</p>
+
+      <div class="hero__info wrap">
         <p class="eyebrow">Founder / Los Angeles, CA</p>
-        <h1 id="me-title" class="me__name"><span>Aiden</span><span>Jolly</span></h1>
+        <h1 id="hero-title" class="hero__name">Aiden Jolly</h1>
+        <p class="hero__brands">JOLLYWORLD <span>/</span> VYRE Records &amp; Clothing</p>
+      </div>
+    </section>
 
-        <div class="profile">
-          <figure class="portrait">
-            <img src="assets/aiden.jpg" width="552" height="990" alt="Aiden Jolly in a JOLLYWORLD Staff hoodie">
-          </figure>
-          <div class="profile__side">
-            <dl class="facts">
-              <div><dt>Based</dt><dd>Los Angeles</dd></div>
-              <div><dt>Age</dt><dd>14</dd></div>
-              <div><dt>LA time</dt><dd id="la-time">--:--</dd></div>
-              <div><dt>Running</dt><dd>JOLLYWORLD<br>VYRE</dd></div>
-            </dl>
-            <p class="portrait__cap">Fig. 01 / In JOLLYWORLD staff</p>
-          </div>
-        </div>
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>JOLLYWORLD</span><span>&#10033;</span><span>VYRE Records &amp; Clothing</span><span>&#10033;</span><span>The Homegrown Tour</span><span>&#10033;</span><span>First Edition</span><span>&#10033;</span><span>Los Angeles</span><span>&#10033;</span>
+        <span>JOLLYWORLD</span><span>&#10033;</span><span>VYRE Records &amp; Clothing</span><span>&#10033;</span><span>The Homegrown Tour</span><span>&#10033;</span><span>First Edition</span><span>&#10033;</span><span>Los Angeles</span><span>&#10033;</span>
+      </div>
+    </div>
 
-        <p class="me__bio">
+    <!-- ABOUT -->
+    <section class="about" aria-label="About">
+      <div class="wrap">
+        <dl class="stats">
+          <div><dt>Age</dt><dd>14</dd></div>
+          <div><dt>Brands</dt><dd>02</dd></div>
+          <div><dt>LA time</dt><dd id="la-time">--:--</dd></div>
+        </dl>
+        <p class="about__bio">
           I'm a 14-year-old founder from Los Angeles. I grew up on rap, and I build the
           things I wish already existed: a festival that takes the music back to house
           parties, and a label and clothing brand you have to be invited into.
         </p>
+      </div>
+    </section>
 
-        <div class="building">
-          <p class="label">What I'm building</p>
-          <a class="building__row" href="#jollyworld">
-            <span class="building__brand">JOLLYWORLD</span>
-            <span class="building__what">Rap festival</span>
-            <span class="arrow" aria-hidden="true">&darr;</span>
+    <!-- BRANDS -->
+    <section id="brands" class="brands" aria-labelledby="brands-title">
+      <h2 id="brands-title" class="mega" data-drift="-1">What I&rsquo;m building</h2>
+      <div class="wrap">
+        <div class="cards">
+          <a class="card card--jw" href="#jollyworld">
+            <span class="card__top"><span>No. 01</span><span>Est. LA</span></span>
+            <span class="card__logo">JOLLY<br>WORLD</span>
+            <span class="card__foot"><span>Rap festival</span><span aria-hidden="true">&darr;</span></span>
           </a>
-          <a class="building__row" href="#vyre">
-            <span class="building__brand">VYRE</span>
-            <span class="building__what">Records &amp; Clothing</span>
-            <span class="arrow" aria-hidden="true">&darr;</span>
+          <a class="card card--vy" href="#vyre">
+            <span class="card__top"><span>No. 02</span><span>Invite only</span></span>
+            <span class="card__logo">VYRE</span>
+            <span class="card__foot"><span>Records &amp; Clothing</span><span aria-hidden="true">&darr;</span></span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 2. JOLLYWORLD -->
+    <!-- QUOTE: words light up as you scroll -->
+    <section class="quote" aria-label="Quote">
+      <div class="quote__stage">
+        <div class="wrap">
+          <p class="quote__mark" aria-hidden="true">&ldquo;</p>
+          <blockquote class="quote__text" id="quote-text">I&rsquo;d rather be remembered for what I <em>built</em> than what I was <em>given.</em></blockquote>
+          <p class="quote__by">Aiden Jolly</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOLLYWORLD -->
     <section id="jollyworld" class="jw" aria-labelledby="jw-title">
       <div class="wrap">
         <div class="jw__head">
           <p class="jw__tag">Rap festival / Est. Los Angeles</p>
           <!-- LOGO PLACEHOLDER: swap this h2 text for <img src="assets/jollyworld-logo.svg" alt="JOLLYWORLD"> -->
-          <h2 id="jw-title" class="jw__logo">JOLLY<br>WORLD</h2>
+          <h2 id="jw-title" class="jw__logo"><span data-drift="1">JOLLY</span><span data-drift="-1">WORLD</span></h2>
         </div>
 
         <div class="tour">
@@ -116,7 +150,7 @@
       </div>
     </section>
 
-    <!-- 3. VYRE -->
+    <!-- VYRE -->
     <section id="vyre" class="vy" aria-labelledby="vy-title">
       <div class="wrap">
         <div class="vy__head">
@@ -142,11 +176,11 @@
       </div>
     </section>
 
-    <!-- 4. CONTACT -->
+    <!-- CONTACT -->
     <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="mega mega--solid" data-drift="1">Let&rsquo;s build</h2>
       <div class="wrap">
-        <p class="eyebrow">Contact</p>
-        <h2 id="contact-title" class="contact__title">Bookings, collabs, press.</h2>
+        <p class="eyebrow">Bookings, collabs, press</p>
 
         <div class="email">
           <a class="email__addr" href="mailto:aidenrjolly@gmail.com">aidenrjolly@gmail.com</a>
